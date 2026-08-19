@@ -1,0 +1,46 @@
+{
+  "name": "FunTime Legit",
+  "author": "FpotN",
+  "version": "1.0",
+  "moduleConfigs": {
+    "TriggerBot": {
+      "enabled": true,
+      "settings": {
+        "Цели": ["Все"],
+        "Режим PvP": ["1.9+ (Кулдаун и криты)"],
+        "Умные криты": true,
+        "Только криты": false,
+        "Только с оружием": false,
+        "Дистанция": 3.0
+      }
+    },
+    "MaceSwap": {
+      "enabled": true,
+      "settings": {
+        "Мин. падение": 3.0,
+        "Только меч": true
+      }
+    },
+    "AutoTotem": {
+      "enabled": true,
+      "settings": {
+        "Здоровье": 6.0,
+        "Своп": true
+      }
+    },
+    "Sprint": {
+      "enabled": true,
+      "settings": {}
+    },
+    "InvMove": {
+      "enabled": true,
+      "settings": {}
+    },
+    "CustomTheme": {
+      "enabled": true,
+      "settings": {
+        "Тема оформления": ["Dark (Тёмная)"]
+      }
+    }
+  }
+}
