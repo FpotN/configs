@@ -1,0 +1,30 @@
+[
+  {
+    "name": "FunTime Legit",
+    "author": "FpotN",
+    "description": "Легитный конфиг под FunTime 1.21.4 (TriggerBot 1.9, AutoTotem, ElytraSwap)",
+    "key": "gh:FpotN/configs/FunTime",
+    "url": "https://raw.githubusercontent.com/FpotN/configs/main/configs/FunTime.json"
+  },
+  {
+    "name": "ReallyWorld PvP",
+    "author": "FpotN",
+    "description": "Конфиг для грифа и замесов на ReallyWorld (MaceSwap, TriggerBot, ShieldBreaker)",
+    "key": "gh:FpotN/configs/ReallyWorld",
+    "url": "https://raw.githubusercontent.com/FpotN/configs/main/configs/ReallyWorld.json"
+  },
+  {
+    "name": "HolyWorld HvH",
+    "author": "FpotN",
+    "description": "Конфиг под HolyWorld (Hitbox, Smart Crits, FastUse, Sprint)",
+    "key": "gh:FpotN/configs/HolyWorld",
+    "url": "https://raw.githubusercontent.com/FpotN/configs/main/configs/HolyWorld.json"
+  },
+  {
+    "name": "HvH Rage",
+    "author": "FpotN",
+    "description": "Максимальный боевой пресет для дуэлей и замесов (TriggerBot, MaceSwap, AutoTotem)",
+    "key": "gh:FpotN/configs/HvH_Rage",
+    "url": "https://raw.githubusercontent.com/FpotN/configs/main/configs/HvH_Rage.json"
+  }
+]
